@@ -1,0 +1,31 @@
+{
+  "heading": "Frequently Asked Questions",
+  "paragraph": "Find quick answers to common questions about buying and managing properties in Dubai.",
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Do you help with property registration in Dubai?",
+      "answer": "Yes, we assist with the entire property registration process including documentation, NOC collection, and title deed transfer through the Dubai Land Department."
+    },
+    {
+      "id": "faq-2",
+      "question": "Can foreigners buy freehold property in the UAE?",
+      "answer": "Absolutely. Foreigners can purchase freehold properties in designated areas of Dubai and other Emirates. Buyers receive full ownership rights and can resell, lease, or transfer the property."
+    },
+    {
+      "id": "faq-3",
+      "question": "What are the typical service charges for apartments?",
+      "answer": "Service charges vary depending on the community and building facilities. On average, charges range from AED 10 to AED 30 per sq. ft. annually and cover maintenance, security, and common area cleaning."
+    },
+    {
+      "id": "faq-4",
+      "question": "Do you offer mortgage assistance?",
+      "answer": "Yes, we work with leading UAE banks to offer mortgage support. Our team helps buyers compare interest rates, prepare documentation, and get pre-approval for faster transactions."
+    },
+    {
+      "id": "faq-5",
+      "question": "How long does the property buying process take?",
+      "answer": "If all documents are ready, the entire process — from signing the agreement to receiving the title deed — usually takes between 2 to 4 weeks in Dubai."
+    }
+  ]
+}
